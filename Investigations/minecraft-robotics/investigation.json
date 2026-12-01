@@ -1,0 +1,1185 @@
+{
+  "id": "minecraft-robotics",
+  "title": "Minecraft Robotics and Mechanical Engineering — What machines can we invent in a block world?",
+  "source_folder": "https://github.com/JadanPoll/Frontier.Minecraft_Redstone_And_Robotics",
+  "sources": [
+    {
+      "id": "piston",
+      "title": "Piston mechanics",
+      "url": "https://minecraft.wiki/w/Piston",
+      "role": "vanilla: Indexed rules for movement and adhesion"
+    },
+    {
+      "id": "extender",
+      "title": "Piston circuits",
+      "url": "https://minecraft.wiki/w/Redstone_circuits/Piston",
+      "role": "vanilla: Extenders and control mechanisms"
+    },
+    {
+      "id": "uses",
+      "title": "Piston uses",
+      "url": "https://minecraft.wiki/w/Tutorial:Piston_uses",
+      "role": "vanilla: Doors and extenders"
+    },
+    {
+      "id": "fly",
+      "title": "Flying machines",
+      "url": "https://minecraft.wiki/w/Tutorial:Flying_machines",
+      "role": "vanilla: Engines, payloads, extensions, docking and four-way machines"
+    },
+    {
+      "id": "honey",
+      "title": "Honey Block Heroes",
+      "url": "https://www.minecraft.net/en-us/article/honey-block-machines",
+      "role": "vanilla: Mojang's examples of conveyors and multi-engine lifts"
+    },
+    {
+      "id": "door",
+      "title": "100x100 flush and seamless door",
+      "url": "https://www.youtube.com/watch?v=Dm9a_Eb8MXo",
+      "role": "vanilla: Historical large expandable door demonstration"
+    },
+    {
+      "id": "quarry",
+      "title": "How To Build The Ultimate Quarry In Minecraft",
+      "url": "https://www.youtube.com/watch?v=ElJ0tEybX_g",
+      "role": "vanilla: Engineering integration demonstration"
+    },
+    {
+      "id": "archivevideo",
+      "title": "This Should NOT Have Been One Video",
+      "url": "https://www.youtube.com/watch?v=u3fCQsDKkqQ",
+      "role": "vanilla: Catalog of technical constructions; credits in description"
+    },
+    {
+      "id": "dock",
+      "title": "15-block docking machine schematic",
+      "url": "https://vjeux.github.io/redstonepedia/circuits/fly/fly-docking-15b-narrow.html",
+      "role": "vanilla: Downloadable example with repeatable round trip"
+    },
+    {
+      "id": "payload",
+      "title": "Flying machine payload schematic",
+      "url": "https://vjeux.github.io/redstonepedia/circuits/fly/fly-payload-n1.html",
+      "role": "vanilla: Example with payload"
+    },
+    {
+      "id": "archive",
+      "title": "Slimestone Tech Archive",
+      "url": "https://discord.gg/njpAkGb5tc",
+      "role": "vanilla: Community mechanism and schematic archive; invitation indexed, not joined"
+    },
+    {
+      "id": "tmc",
+      "title": "Technical Minecraft resources index",
+      "url": "https://gist.github.com/JoakimThorsen/e90bd7a588af25ae529530987d9acc8a",
+      "role": "vanilla: Broader community discovery index"
+    },
+    {
+      "id": "storage",
+      "title": "Minecraft Storage Catalog",
+      "url": "https://storagecatalog.org/",
+      "role": "vanilla: Logistics archive"
+    },
+    {
+      "id": "evo",
+      "title": "EvoCraft: A New Challenge for Open-Endedness",
+      "url": "https://arxiv.org/abs/2012.04751",
+      "role": "research: 2020 baseline and failure to evolve flying machines"
+    },
+    {
+      "id": "qd",
+      "title": "Evolving Flying Machines in Minecraft Using Quality Diversity",
+      "url": "https://arxiv.org/abs/2302.00782",
+      "role": "research: 2023 successful evolutionary search"
+    },
+    {
+      "id": "scope",
+      "title": "SCOPE Minecraft research",
+      "url": "https://people.southwestern.edu/~schrum2/SCOPE/minecraft.php",
+      "role": "research: Implementations and demonstrations"
+    },
+    {
+      "id": "real",
+      "title": "ITU Robotics, Evolution and Artificial Life Lab",
+      "url": "https://real.itu.dk/project/open-ended-evolution/",
+      "role": "research: Open-ended evolution program"
+    },
+    {
+      "id": "carpet",
+      "title": "Fabric Carpet",
+      "url": "https://github.com/gnembon/fabric-carpet",
+      "role": "instrumentation: Tick control and experimental environment"
+    },
+    {
+      "id": "scarpet",
+      "title": "Scarpet blocks and world API",
+      "url": "https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/BlocksAndWorldAccess.md",
+      "role": "instrumentation: Programmatic state inspection and world manipulation"
+    },
+    {
+      "id": "litematica",
+      "title": "Litematica",
+      "url": "https://github.com/maruohon/litematica",
+      "role": "instrumentation: Schematic capture and reproduction"
+    },
+    {
+      "id": "mblocks",
+      "title": "MIT M-Blocks",
+      "url": "https://www.csail.mit.edu/research/m-blocks-modular-robotics",
+      "role": "physical analogue: Self-reconfigurable modular robots"
+    },
+    {
+      "id": "electro",
+      "title": "MIT ElectroVoxel",
+      "url": "https://hcie.csail.mit.edu/research/Electrovoxel/electrovoxel.html",
+      "role": "physical analogue: Electromagnetic hinging and pivoting"
+    },
+    {
+      "id": "recursive",
+      "title": "Recursive Robotic Assemblers",
+      "url": "https://dspace.mit.edu/entities/publication/df79f391-6cf5-4f8c-bbd3-409b3fed95b8",
+      "role": "physical analogue: Functional voxels and recursive construction"
+    },
+    {
+      "id": "discrete",
+      "title": "Discrete robotic construction",
+      "url": "https://dspace.mit.edu/entities/publication/1cd44178-eaba-4257-ba97-6fdf3642b0d1",
+      "role": "physical analogue: Integrated mechanisms, structure, actuation and circuitry"
+    },
+    {
+      "id": "mila",
+      "title": "Modular Inchworm Lattice Assembler robots",
+      "url": "https://sap.mit.edu/news/robotically-assembled-building-blocks-could-make-construction-more-efficient-and-sustainable",
+      "role": "physical analogue: 2026 physical lattice traversal and voxel manipulation"
+    },
+    {
+      "id": "hier",
+      "title": "Hierarchical Discrete Lattice Assembly",
+      "url": "https://dspace.mit.edu/entities/publication/48488a95-8553-4ed6-82b2-20fa987eb9e0",
+      "role": "physical analogue: Hierarchical construction and digital twin"
+    },
+    {
+      "id": "vik",
+      "title": "Voxel Invention Kit",
+      "url": "https://news.mit.edu/2025/new-platform-lets-anyone-rapidly-prototype-large-sturdy-interactive-structures-0318",
+      "role": "physical analogue: Discrete structural prototyping with FEA"
+    },
+    {
+      "id": "create",
+      "title": "Create mod",
+      "url": "https://github.com/Creators-of-Create/Create",
+      "role": "modded: Mechanical bearings, gantries and arms; different substrate"
+    },
+    {
+      "id": "arm",
+      "title": "Six-axis Minecraft robot arm",
+      "url": "https://github.com/ConnallM/6dof-arm",
+      "role": "modded: Create/Aeronautics/ComputerCraft arm and docking; repository claims"
+    },
+    {
+      "id": "avionics",
+      "title": "Create Avionics",
+      "url": "https://solastrius.github.io/CreateAvionics/",
+      "role": "modded: ComputerCraft interface for ship peripherals"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "MR-ROOT",
+      "question": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "answer": [
+        "Start with the unusual available actions: translate a block, attach and detach moving groups, detect changes, transfer items and selectively alter the environment. Unlike real-world mechanics, there is no general torque or rigid-body rotation primitive in vanilla Minecraft. Separate established designs from proposed capabilities, and keep modded physics and physical robots as comparison substrates."
+      ],
+      "entry": false
+    },
+    {
+      "id": "MR-MOTION",
+      "question": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "term_ids": [
+        "mcrobot-t-0001",
+        "mcrobot-t-0002",
+        "mcrobot-t-0003"
+      ],
+      "answer": [
+        "A moving assembly can partition into subassemblies. One piston advances a second group, then another actuator moves the first group into the new relative position. The machine's internal changes supply the next trigger. This is a repeated shape cycle with a nonzero net displacement."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-CYCLE",
+      "question": "What actually moves during each stroke of a six-block Minecraft flying machine?",
+      "term_ids": [
+        "mcrobot-t-0004",
+        "mcrobot-t-0005",
+        "mcrobot-t-0006"
+      ],
+      "answer": [
+        "Track the positions and orientations of the two pistons, two sticky blocks and two observers in a documented engine. Step the game one tick at a time, recording extension, retraction and the updates that initiate subsequent strokes. Compare the shape at successive cycle boundaries after subtracting the displacement.",
+        "This reveals a mechanical state machine whose control signals move with its body. The precise schedule must be recovered from the selected schematic and game version rather than inferred from block count."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "dock",
+          "ref": "Downloadable example with repeatable round trip",
+          "level": "directional"
+        },
+        {
+          "source_id": "carpet",
+          "ref": "Tick control and experimental environment",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-MOTION"
+    },
+    {
+      "id": "MR-TURN",
+      "question": "How can a Minecraft flying machine travel east and then north when pistons cannot rotate its body?",
+      "term_ids": [
+        "mcrobot-t-0007",
+        "mcrobot-t-0008",
+        "mcrobot-t-0009"
+      ],
+      "answer": [
+        "Four-directional flying machines exist. A change of travel direction need not rotate the blocks: a machine can carry engines aligned to different axes and selectively enable them. The challenge is repositioning or disabling the other engines so their attachment and power conditions do not obstruct the active one.",
+        "Inspect the four-way designs in the wiki, then extract the transition from one travel axis to the next. Distinguish manual direction selection from autonomous path following."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-MOTION"
+    },
+    {
+      "id": "MR-WALL",
+      "question": "Could a piston robot move around an obstacle instead of stopping when its slime blocks touch it?",
+      "term_ids": [
+        "mcrobot-t-0010",
+        "mcrobot-t-0011",
+        "mcrobot-t-0012"
+      ],
+      "answer": [
+        "A conventional flyer may stall or pick up unexpected blocks. A candidate autonomous mechanism needs a way to detect a blocked forward step, disengage or reverse, choose an orthogonal engine and restore its original heading. Observers report particular local changes, not arbitrary range or contact.",
+        "First test a fixed obstacle course with known geometry, then vary obstacle positions without rebuilding the robot. This is an open design problem; no general obstacle-avoiding vanilla robot is established by the four-way examples."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-MOTION"
+    },
+    {
+      "id": "MR-ADHESION",
+      "question": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "term_ids": [
+        "mcrobot-t-0013",
+        "mcrobot-t-0014",
+        "mcrobot-t-0015"
+      ],
+      "answer": [
+        "A piston moves a constrained group of blocks, not a freely deforming material. Adhesive blocks enlarge that group; immovable blocks, interference and the push limit can prevent the entire move. Honey and slime do not stick to one another, so a boundary between them can separate neighboring moving sections."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "honey",
+          "ref": "Mojang's examples of conveyors and multi-engine lifts",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-EXTEND",
+      "question": "How can a Minecraft elevator carry a platform containing far more than twelve blocks?",
+      "term_ids": [
+        "mcrobot-t-0016",
+        "mcrobot-t-0017",
+        "mcrobot-t-0018"
+      ],
+      "answer": [
+        "Divide the platform into independently movable groups and coordinate engines. Adjacent slime and honey sections can move without bonding into one oversized payload. Mojang featured a lift built by combining flying-machine designs.",
+        "Draw the moved-block set for every stroke, not just the final platform. A schematic may carry a large payload only because the intermediate loads stay below the limit and the groups remain synchronized."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "honey",
+          "ref": "Mojang's examples of conveyors and multi-engine lifts",
+          "level": "directional"
+        },
+        {
+          "source_id": "payload",
+          "ref": "Example with payload",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ADHESION"
+    },
+    {
+      "id": "MR-GRIP",
+      "question": "Can slime and honey blocks act like a mechanical gripper that picks up a block and releases it somewhere else?",
+      "term_ids": [
+        "mcrobot-t-0019",
+        "mcrobot-t-0020",
+        "mcrobot-t-0021"
+      ],
+      "answer": [
+        "Adhesion is ordinarily a property of neighboring materials, not a programmable on/off clutch. A candidate gripper must change geometry, use a piston to separate a payload, or hand it to another actuator. The useful contract is acquire, move, release and reset without unintentionally collecting neighboring blocks.",
+        "Try a single movable payload in a fixture before attempting arbitrary objects. No universal vanilla gripper is claimed."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "discrete",
+          "ref": "Integrated mechanisms, structure, actuation and circuitry",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ADHESION"
+    },
+    {
+      "id": "MR-MANIP",
+      "question": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "term_ids": [
+        "mcrobot-t-0022",
+        "mcrobot-t-0023",
+        "mcrobot-t-0024"
+      ],
+      "answer": [
+        "An extender composes multiple linear strokes. A multi-axis mechanism could move a payload through a sequence of translations, but vanilla pistons do not provide a generic rotary joint. The meaningful manipulation workspace is the set of reachable block configurations, not an ideal continuous arm workspace."
+      ],
+      "references": [
+        {
+          "source_id": "extender",
+          "ref": "Extenders and control mechanisms",
+          "level": "directional"
+        },
+        {
+          "source_id": "uses",
+          "ref": "Doors and extenders",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-RETRACT",
+      "question": "Why is pulling a block back three spaces harder than pushing it three spaces with stacked pistons?",
+      "term_ids": [
+        "mcrobot-t-0025",
+        "mcrobot-t-0026",
+        "mcrobot-t-0027"
+      ],
+      "answer": [
+        "An extension chain must recover the distal piston and payload after each stroke. Simply powering all pistons backward cannot guarantee that the movable pieces are adjacent to the sticky faces when required. Triple extenders therefore need carefully sequenced intermediate configurations.",
+        "Trace an existing triple extender backward from full extension. At every stage record which actuator can actually reach the next block to be pulled."
+      ],
+      "references": [
+        {
+          "source_id": "extender",
+          "ref": "Extenders and control mechanisms",
+          "level": "directional"
+        },
+        {
+          "source_id": "uses",
+          "ref": "Doors and extenders",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-MANIP"
+    },
+    {
+      "id": "MR-DOOR",
+      "question": "How can a 100-by-100 Minecraft wall disappear without leaving visible gaps or exposed machinery?",
+      "term_ids": [
+        "mcrobot-t-0028",
+        "mcrobot-t-0029",
+        "mcrobot-t-0030"
+      ],
+      "answer": [
+        "The historical IFSS-1 demonstration is a useful extreme case of spatially coordinated movement. Large flush doors are not merely scaled ordinary doors: panel transport, hidden storage, synchronization and reset must compose. Study the actual design and version before attributing its behavior to a particular technique.",
+        "Recover one repeated section and its interface to adjacent sections. Ask which operations must be globally coordinated and which can be local."
+      ],
+      "references": [
+        {
+          "source_id": "door",
+          "ref": "Historical large expandable door demonstration",
+          "level": "directional"
+        },
+        {
+          "source_id": "uses",
+          "ref": "Doors and extenders",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-MANIP"
+    },
+    {
+      "id": "MR-HANDOFF",
+      "question": "Could a Minecraft mechanism pass a solid block from one moving arm to another without losing control of it?",
+      "term_ids": [
+        "mcrobot-t-0031",
+        "mcrobot-t-0032",
+        "mcrobot-t-0033"
+      ],
+      "answer": [
+        "The handoff must place the payload in a position where the second actuator can move it, then remove or reposition the first attachment without blocking the next stroke. Unlike a hopper transferring an item entity, this is transport of an existing world block.",
+        "Design a two-stage fixed fixture and enumerate acquire, handoff and return configurations. Then test different arrival timings and unexpected adhesion. The proposed mechanism is not yet built."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "extender",
+          "ref": "Extenders and control mechanisms",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-MANIP"
+    },
+    {
+      "id": "MR-SENSE",
+      "question": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "term_ids": [
+        "mcrobot-t-0034",
+        "mcrobot-t-0035",
+        "mcrobot-t-0036"
+      ],
+      "answer": [
+        "An observer reports particular changes in a neighboring block or state. Other blocks offer distinct sensing channels, such as a comparator measuring inventory and tripwire detecting entities. A robot must arrange its sensors and actions so different external situations produce distinguishable observations."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "honey",
+          "ref": "Mojang's examples of conveyors and multi-engine lifts",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-TOUCH",
+      "question": "Can a Minecraft flying machine tell that its piston failed to extend, without a player watching it?",
+      "term_ids": [
+        "mcrobot-t-0037",
+        "mcrobot-t-0038",
+        "mcrobot-t-0039"
+      ],
+      "answer": [
+        "One candidate is to observe an expected change in the moving structure and combine that signal with a timeout implemented by a local circuit. No observed movement is ambiguous: the mechanism might be obstructed, unpowered or outside ticking chunks.",
+        "Build a stationary actuator test rig first; compare observed changes for free and blocked strokes. Then investigate whether the same sensing circuit can travel with an engine."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-SENSE"
+    },
+    {
+      "id": "MR-DOCK",
+      "question": "How can a Minecraft flying machine stop at a station and automatically travel back the way it came?",
+      "term_ids": [
+        "mcrobot-t-0040",
+        "mcrobot-t-0041",
+        "mcrobot-t-0042"
+      ],
+      "answer": [
+        "A station can provide a stop or trigger geometry that interacts with an arriving observer or engine. A documented 15-block arrangement includes two docking stations and an on/off lever; it is a strong small baseline for autonomous shuttle behavior.",
+        "Recover the exact boundary events on arrival and departure; vary the arrival state and disable the return trigger to distinguish stopping from reversing."
+      ],
+      "references": [
+        {
+          "source_id": "dock",
+          "ref": "Downloadable example with repeatable round trip",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-SENSE"
+    },
+    {
+      "id": "MR-CONVEY",
+      "question": "How can a Minecraft machine move materials continuously when pistons only move in discrete strokes?",
+      "term_ids": [
+        "mcrobot-t-0043",
+        "mcrobot-t-0044",
+        "mcrobot-t-0045"
+      ],
+      "answer": [
+        "A material transport mechanism can exploit a sequence of contact interactions. Honey blocks can carry certain entities with their motion, while a solid world block needs a different moving or handoff mechanism. Define whether the cargo is an item entity, inventory stack, world block or player before choosing a design."
+      ],
+      "references": [
+        {
+          "source_id": "honey",
+          "ref": "Mojang's examples of conveyors and multi-engine lifts",
+          "level": "directional"
+        },
+        {
+          "source_id": "storage",
+          "ref": "Logistics archive",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-BELT",
+      "question": "How can moving honey blocks act as a conveyor belt for items in Minecraft?",
+      "term_ids": [
+        "mcrobot-t-0046",
+        "mcrobot-t-0047",
+        "mcrobot-t-0048"
+      ],
+      "answer": [
+        "Mojang's Honey Block Heroes describes a player-built conveyor exploiting honey's interaction with items. The interesting test is net item displacement over a complete actuator cycle: a mechanism returning to its original position must still deliver cargo in one direction.",
+        "Recover the actual contact sequence and measure throughput, missed items and behavior at the downstream handoff. Do not assume that item entities and solid blocks move alike."
+      ],
+      "references": [
+        {
+          "source_id": "honey",
+          "ref": "Mojang's examples of conveyors and multi-engine lifts",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-CONVEY"
+    },
+    {
+      "id": "MR-EXCAVATE",
+      "question": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "term_ids": [
+        "mcrobot-t-0049",
+        "mcrobot-t-0050",
+        "mcrobot-t-0051"
+      ],
+      "answer": [
+        "Tunnel borers, quarries and world eaters are established classes of slimestone construction. Their challenge is composing movement, terrain interaction, clearing space and avoiding interference with their own mechanism. Excavation is not equivalent to gathering usable resources; compare designs by their actual output."
+      ],
+      "references": [
+        {
+          "source_id": "quarry",
+          "ref": "Engineering integration demonstration",
+          "level": "directional"
+        },
+        {
+          "source_id": "archivevideo",
+          "ref": "Catalog of technical constructions; credits in description",
+          "level": "directional"
+        },
+        {
+          "source_id": "archive",
+          "ref": "Community mechanism and schematic archive; invitation indexed, not joined",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-QUARRY",
+      "question": "Why does an automated Minecraft quarry need more machinery than a row of flying machines?",
+      "term_ids": [
+        "mcrobot-t-0052",
+        "mcrobot-t-0053",
+        "mcrobot-t-0054"
+      ],
+      "answer": [
+        "The quarry demonstration provides a real integration case: multiple motion and material-handling functions have to operate over a large region. Inspect the demonstration to recover its actual subsystems, especially repositioning, clearance and collection, rather than assuming they are identical in all quarry designs.",
+        "Draw a dependency diagram from the demonstrated machine; identify the smallest functional subsystem that can be tested independently and the interfaces that make it a quarry."
+      ],
+      "references": [
+        {
+          "source_id": "quarry",
+          "ref": "Engineering integration demonstration",
+          "level": "directional"
+        },
+        {
+          "source_id": "archive",
+          "ref": "Community mechanism and schematic archive; invitation indexed, not joined",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-EXCAVATE"
+    },
+    {
+      "id": "MR-BRIDGE",
+      "question": "Could a Minecraft robot build a permanent bridge as it crosses an empty ravine?",
+      "term_ids": [
+        "mcrobot-t-0055",
+        "mcrobot-t-0056",
+        "mcrobot-t-0057"
+      ],
+      "answer": [
+        "Flight alone is possible in an empty volume. Building a permanent bridge requires sourcing material and depositing blocks at new positions while the robot continues to move. Vanilla pistons relocate existing world blocks, but they are not general item-to-block placers; dispensers have specific placement behaviors, not universal placement.",
+        "Begin with a finite preloaded solid-block payload and a short gap. Distinguish a moving platform, a finite bridge deployer and an indefinitely self-supplying builder. The last capability is not established."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "discrete",
+          "ref": "Integrated mechanisms, structure, actuation and circuitry",
+          "level": "directional"
+        },
+        {
+          "source_id": "mila",
+          "ref": "2026 physical lattice traversal and voxel manipulation",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-EXCAVATE"
+    },
+    {
+      "id": "MR-ASSEMBLY",
+      "question": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "term_ids": [
+        "mcrobot-t-0058",
+        "mcrobot-t-0059",
+        "mcrobot-t-0060"
+      ],
+      "answer": [
+        "A machine's structure and control can be interdependent: changing the arrangement may also change the next action. Modular robotics studies offer useful design concepts, but their actuators, couplers and supply chains differ from vanilla Minecraft. Separate geometric reconfiguration, module assembly, and resource-to-functional-machine fabrication."
+      ],
+      "references": [
+        {
+          "source_id": "mblocks",
+          "ref": "Self-reconfigurable modular robots",
+          "level": "directional"
+        },
+        {
+          "source_id": "electro",
+          "ref": "Electromagnetic hinging and pivoting",
+          "level": "directional"
+        },
+        {
+          "source_id": "recursive",
+          "ref": "Functional voxels and recursive construction",
+          "level": "directional"
+        },
+        {
+          "source_id": "discrete",
+          "ref": "Integrated mechanisms, structure, actuation and circuitry",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-MODULE",
+      "question": "Could two independent Minecraft flying machines meet and become a single machine that can carry a larger payload?",
+      "term_ids": [
+        "mcrobot-t-0061",
+        "mcrobot-t-0062",
+        "mcrobot-t-0063"
+      ],
+      "answer": [
+        "A useful docking event must align positions, stop both motion cycles, establish a movable coupling, and permit a new coordinated cycle. Slime and honey can give distinct coupling boundaries, but a bond that exceeds the piston limit can immobilize the result.",
+        "Test two stationary modules first; then add independent approach and alignment. Require the joined machine to move, separate and resume independent operation. This is an unverified design challenge."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "mblocks",
+          "ref": "Self-reconfigurable modular robots",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ASSEMBLY"
+    },
+    {
+      "id": "MR-REPLICATE",
+      "question": "What stops a vanilla Minecraft robot from constructing an exact copy of itself from a chest of raw materials?",
+      "term_ids": [
+        "mcrobot-t-0064",
+        "mcrobot-t-0065",
+        "mcrobot-t-0066"
+      ],
+      "answer": [
+        "A proposed replicator must turn stored items into the right oriented world blocks, manipulate those blocks into a functional assembly, activate it, and replenish resources. Generic placement is a critical missing capability in ordinary vanilla Redstone; moving preplaced blocks is a weaker task.",
+        "MIT's recursive robotic assembler work is a useful contrast because its functional voxels and hardware connections are designed to support assembly. Avoid claiming that its physical result transfers to vanilla Minecraft. Try reproducing a simple assembly from pre-positioned modules before escalating to full replication."
+      ],
+      "references": [
+        {
+          "source_id": "recursive",
+          "ref": "Functional voxels and recursive construction",
+          "level": "directional"
+        },
+        {
+          "source_id": "discrete",
+          "ref": "Integrated mechanisms, structure, actuation and circuitry",
+          "level": "directional"
+        },
+        {
+          "source_id": "evo",
+          "ref": "2020 baseline and failure to evolve flying machines",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ASSEMBLY"
+    },
+    {
+      "id": "MR-SEARCH",
+      "question": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "term_ids": [
+        "mcrobot-t-0067",
+        "mcrobot-t-0068",
+        "mcrobot-t-0069"
+      ],
+      "answer": [
+        "EvoCraft's original baseline struggled to evolve moving machines; later quality-diversity research successfully evolved flying machines. This suggests that keeping intermediate designs with varied behavior can be more fruitful than rewarding only the final target. Novelty relative to human designs still needs separate evidence."
+      ],
+      "references": [
+        {
+          "source_id": "evo",
+          "ref": "2020 baseline and failure to evolve flying machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "qd",
+          "ref": "2023 successful evolutionary search",
+          "level": "directional"
+        },
+        {
+          "source_id": "scope",
+          "ref": "Implementations and demonstrations",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-REPRESENT",
+      "question": "If I want a piston mechanism to move a block around a corner, how can software search the possible sequences without simulating millions of entire worlds?",
+      "term_ids": [
+        "mcrobot-t-0070",
+        "mcrobot-t-0071",
+        "mcrobot-t-0072"
+      ],
+      "answer": [
+        "Represent a state with the relevant block positions, orientations, actuator states and pending events. Candidate actions are legal activations; a successful search reaches a target arrangement. A small abstract transition model can prune impossible pushes and collisions, then shortlisted sequences must be evaluated in the actual pinned game.",
+        "Test abstraction errors using cases with observers, short pulses and competing updates. Model only the subset justified by the intended mechanisms."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        },
+        {
+          "source_id": "scarpet",
+          "ref": "Programmatic state inspection and world manipulation",
+          "level": "directional"
+        },
+        {
+          "source_id": "carpet",
+          "ref": "Tick control and experimental environment",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-SEARCH"
+    },
+    {
+      "id": "MR-EVOLVE",
+      "question": "Why did researchers initially fail to evolve even a simple Minecraft flying machine, and what changed when they succeeded?",
+      "term_ids": [
+        "mcrobot-t-0073",
+        "mcrobot-t-0074",
+        "mcrobot-t-0075"
+      ],
+      "answer": [
+        "The 2020 EvoCraft paper reported failure to evolve a moving machine in its initial baseline; the 2023 study used fitness-based and quality-diversity approaches to evolve flyers. A useful question is how the encoding, behavioral descriptors and search budget influence the availability of stepping stones.",
+        "Read the actual methods and replicate a small comparison before attributing the improvement solely to novelty. Compare verified repeating displacement rather than an isolated movement."
+      ],
+      "references": [
+        {
+          "source_id": "evo",
+          "ref": "2020 baseline and failure to evolve flying machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "qd",
+          "ref": "2023 successful evolutionary search",
+          "level": "directional"
+        },
+        {
+          "source_id": "scope",
+          "ref": "Implementations and demonstrations",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-SEARCH"
+    },
+    {
+      "id": "MR-INSTRUMENT",
+      "question": "How can I tell whether a Minecraft robot is genuinely moving itself rather than merely falling apart and sending one block flying?",
+      "term_ids": [
+        "mcrobot-t-0076",
+        "mcrobot-t-0077",
+        "mcrobot-t-0078"
+      ],
+      "answer": [
+        "Measure connected or identifiable component positions at repeated cycle boundaries. Require the relevant configuration to recur up to translation, payload retention and multiple cycles without manual intervention. A centroid shift alone can be caused by moving a fragment.",
+        "Use tick control and state capture to compare initial and final configurations. Preserve schematics, game version, experiment duration and the first failure."
+      ],
+      "references": [
+        {
+          "source_id": "carpet",
+          "ref": "Tick control and experimental environment",
+          "level": "directional"
+        },
+        {
+          "source_id": "scarpet",
+          "ref": "Programmatic state inspection and world manipulation",
+          "level": "directional"
+        },
+        {
+          "source_id": "litematica",
+          "ref": "Schematic capture and reproduction",
+          "level": "directional"
+        },
+        {
+          "source_id": "qd",
+          "ref": "2023 successful evolutionary search",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-SEARCH"
+    },
+    {
+      "id": "MR-ANALOGUE",
+      "question": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "term_ids": [
+        "mcrobot-t-0079",
+        "mcrobot-t-0080",
+        "mcrobot-t-0081"
+      ],
+      "answer": [
+        "Physical voxel robots face gravity, loads, friction, power, tolerances and real connections. Modded Minecraft may offer rotating joints, bearings, programmable computers or rigid-body physics. Each extension changes the action set; it is useful as a comparative experiment but not evidence of a vanilla capability."
+      ],
+      "references": [
+        {
+          "source_id": "mblocks",
+          "ref": "Self-reconfigurable modular robots",
+          "level": "directional"
+        },
+        {
+          "source_id": "mila",
+          "ref": "2026 physical lattice traversal and voxel manipulation",
+          "level": "directional"
+        },
+        {
+          "source_id": "vik",
+          "ref": "Discrete structural prototyping with FEA",
+          "level": "directional"
+        },
+        {
+          "source_id": "create",
+          "ref": "Mechanical bearings, gantries and arms; different substrate",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-INCHWORM",
+      "question": "Why do MIT's block-assembling robots walk across their own constructions, while a Minecraft flying machine needs nothing underneath it?",
+      "term_ids": [
+        "mcrobot-t-0082",
+        "mcrobot-t-0083",
+        "mcrobot-t-0084"
+      ],
+      "answer": [
+        "The physical MILAbot uses end grippers to traverse a lattice and transport voxel payloads. A vanilla flyer can translate assemblies through empty space using game-specific piston rules. Both use alternating relative movements, but the real robot needs force-bearing contacts and structural stability.",
+        "Compare their movement cycles in terms of anchors, moving groups and handoffs. Preserve the transferable planning idea while discarding the false equivalence of forces."
+      ],
+      "references": [
+        {
+          "source_id": "mila",
+          "ref": "2026 physical lattice traversal and voxel manipulation",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "hier",
+          "ref": "Hierarchical construction and digital twin",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ANALOGUE"
+    },
+    {
+      "id": "MR-PIVOT",
+      "question": "What new motions become possible when a block can pivot around its neighbor instead of only sliding one cell?",
+      "term_ids": [
+        "mcrobot-t-0085",
+        "mcrobot-t-0086",
+        "mcrobot-t-0087"
+      ],
+      "answer": [
+        "M-Blocks and ElectroVoxel use physical actuation and couplings to reconfigure cubic modules through rotation. Vanilla piston translation is a different move primitive. A pivot may reach orientations that translation of a fixed block cannot.",
+        "Compare reachable states of a small two- or three-module assembly under translation-only and pivot-enabled models. Distinguish abstract reachability from physical feasibility."
+      ],
+      "references": [
+        {
+          "source_id": "mblocks",
+          "ref": "Self-reconfigurable modular robots",
+          "level": "directional"
+        },
+        {
+          "source_id": "electro",
+          "ref": "Electromagnetic hinging and pivoting",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ANALOGUE"
+    },
+    {
+      "id": "MR-ARM",
+      "question": "How does a six-axis robot arm built with Minecraft mods aim its gripper at a moving airship?",
+      "term_ids": [
+        "mcrobot-t-0088",
+        "mcrobot-t-0089",
+        "mcrobot-t-0090"
+      ],
+      "answer": [
+        "The linked implementation describes Create-based kinetics, Aeronautics bearings and ComputerCraft control with inverse kinematics, collision checks and docking. It is a separate modded substrate, not vanilla Redstone. Inspect the actual code and recorded demonstrations to establish the available pose feedback and how targets are transformed between coordinate frames.",
+        "Compare the inverse-kinematics problem with vanilla's discrete piston-manipulation problem; each has different reachable configurations and control costs."
+      ],
+      "references": [
+        {
+          "source_id": "arm",
+          "ref": "Create/Aeronautics/ComputerCraft arm and docking; repository claims",
+          "level": "directional"
+        },
+        {
+          "source_id": "create",
+          "ref": "Mechanical bearings, gantries and arms; different substrate",
+          "level": "directional"
+        },
+        {
+          "source_id": "avionics",
+          "ref": "ComputerCraft interface for ship peripherals",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-ANALOGUE"
+    },
+    {
+      "id": "MR-TACIT",
+      "question": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "answer": [
+        "The following challenges are deliberately integrated and unexecuted. Each should produce a reproducible schematic and a record of the motion cycles, failures and relevant version settings."
+      ],
+      "parent_id": "MR-ROOT"
+    },
+    {
+      "id": "MR-TACIT-SHUTTLE",
+      "question": "Can I build a Minecraft cargo shuttle that automatically stops at both ends, returns, and restarts after a blocked arrival?",
+      "term_ids": [
+        "mcrobot-t-0091",
+        "mcrobot-t-0092",
+        "mcrobot-t-0093"
+      ],
+      "answer": [
+        "Begin with the documented docking shuttle. Add a finite payload and test empty versus loaded behavior; then specify how it should respond to a temporary obstruction. Preserve the arrival trigger and avoid accidental bonding with station blocks.",
+        "Verify repeated round trips, stable payload and clear recovery behavior. A human manually rebuilding a stalled engine does not satisfy automatic recovery."
+      ],
+      "references": [
+        {
+          "source_id": "dock",
+          "ref": "Downloadable example with repeatable round trip",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-TACIT"
+    },
+    {
+      "id": "MR-TACIT-ARM",
+      "question": "Can I make a Minecraft block-handling station that picks up a block, moves it around a corner, deposits it, and resets for the next block?",
+      "term_ids": [
+        "mcrobot-t-0094",
+        "mcrobot-t-0095",
+        "mcrobot-t-0096"
+      ],
+      "answer": [
+        "Use known piston extenders to constrain the workspace. Work backward from the deposit location to the handoff and pick-up configurations. Specify actuator ordering, attachment surfaces and clearances.",
+        "Verify repeated delivery for the selected block class, including delayed arrival and empty pickup. Record the limitations rather than claiming general-purpose manipulation."
+      ],
+      "references": [
+        {
+          "source_id": "extender",
+          "ref": "Extenders and control mechanisms",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Indexed rules for movement and adhesion",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-TACIT"
+    },
+    {
+      "id": "MR-TACIT-SCALE",
+      "question": "Can I take a working small Minecraft lift and expand it to carry a platform several times larger without increasing the load on any piston?",
+      "term_ids": [
+        "mcrobot-t-0097",
+        "mcrobot-t-0098",
+        "mcrobot-t-0099"
+      ],
+      "answer": [
+        "Recover the small engine's movement phases and interface. Partition a larger platform into independently movable groups with honey/slime separation, then schedule the phases and check each push set against the limit.",
+        "Test worst-case attachments and deliberately delayed sections. A single successful lift is insufficient if repeated cycles desynchronize or jam."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Engines, payloads, extensions, docking and four-way machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "honey",
+          "ref": "Mojang's examples of conveyors and multi-engine lifts",
+          "level": "directional"
+        },
+        {
+          "source_id": "payload",
+          "ref": "Example with payload",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-TACIT"
+    },
+    {
+      "id": "MR-TACIT-INVENT",
+      "question": "Can I write a program that invents and tests a Minecraft mechanism for moving a block to a specified location, without hand-coding the solution?",
+      "term_ids": [
+        "mcrobot-t-0100",
+        "mcrobot-t-0101",
+        "mcrobot-t-0102"
+      ],
+      "answer": [
+        "Choose a bounded test volume and a small actuation/attachment grammar. Search using a simplified push model, then use scripted world reset, block inspection and tick stepping to verify the candidates. Compare search against a known hand-built solution and a random baseline.",
+        "Keep failures where the model predicts success but the game disagrees; use them to refine the model. Reward a repeatable delivery and reset, not an accidental one-time displacement."
+      ],
+      "references": [
+        {
+          "source_id": "scarpet",
+          "ref": "Programmatic state inspection and world manipulation",
+          "level": "directional"
+        },
+        {
+          "source_id": "carpet",
+          "ref": "Tick control and experimental environment",
+          "level": "directional"
+        },
+        {
+          "source_id": "evo",
+          "ref": "2020 baseline and failure to evolve flying machines",
+          "level": "directional"
+        },
+        {
+          "source_id": "qd",
+          "ref": "2023 successful evolutionary search",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "MR-TACIT"
+    }
+  ]
+}

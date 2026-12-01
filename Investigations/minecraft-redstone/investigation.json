@@ -1,7 +1,7 @@
 {
   "id": "minecraft-redstone",
   "title": "Minecraft Redstone — What machines can we discover inside a block world?",
-  "source_folder": "https://github.com/JadanPoll/Frontier.Minecraft_Redstone",
+  "source_folder": "https://github.com/JadanPoll/Frontier.Minecraft_Redstone_And_Robotics",
   "sources": [
     {
       "id": "mechanics",

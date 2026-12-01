@@ -1,0 +1,804 @@
+{
+  "schema_version": "1.0",
+  "domain_id": "minecraft-robotics",
+  "title": "Minecraft robotics — technical vocabulary",
+  "id_policy": "Assign IDs once; preserve across renames and additions. Aliases identify the same concept.",
+  "related_ids_semantics": "Related concepts, not synonyms.",
+  "source_vocabularies": [
+    "https://minecraft.wiki/w/Piston",
+    "https://minecraft.wiki/w/Redstone_circuits/Piston",
+    "https://minecraft.wiki/w/Tutorial:Piston_uses",
+    "https://minecraft.wiki/w/Tutorial:Flying_machines",
+    "https://www.minecraft.net/en-us/article/honey-block-machines",
+    "https://www.youtube.com/watch?v=Dm9a_Eb8MXo",
+    "https://www.youtube.com/watch?v=ElJ0tEybX_g",
+    "https://www.youtube.com/watch?v=u3fCQsDKkqQ",
+    "https://vjeux.github.io/redstonepedia/circuits/fly/fly-docking-15b-narrow.html",
+    "https://vjeux.github.io/redstonepedia/circuits/fly/fly-payload-n1.html",
+    "https://discord.gg/njpAkGb5tc",
+    "https://gist.github.com/JoakimThorsen/e90bd7a588af25ae529530987d9acc8a",
+    "https://storagecatalog.org/",
+    "https://arxiv.org/abs/2012.04751",
+    "https://arxiv.org/abs/2302.00782",
+    "https://people.southwestern.edu/~schrum2/SCOPE/minecraft.php",
+    "https://real.itu.dk/project/open-ended-evolution/",
+    "https://github.com/gnembon/fabric-carpet",
+    "https://github.com/gnembon/fabric-carpet/blob/master/docs/scarpet/api/BlocksAndWorldAccess.md",
+    "https://github.com/maruohon/litematica",
+    "https://www.csail.mit.edu/research/m-blocks-modular-robotics",
+    "https://hcie.csail.mit.edu/research/Electrovoxel/electrovoxel.html",
+    "https://dspace.mit.edu/entities/publication/df79f391-6cf5-4f8c-bbd3-409b3fed95b8",
+    "https://dspace.mit.edu/entities/publication/1cd44178-eaba-4257-ba97-6fdf3642b0d1",
+    "https://sap.mit.edu/news/robotically-assembled-building-blocks-could-make-construction-more-efficient-and-sustainable",
+    "https://dspace.mit.edu/entities/publication/48488a95-8553-4ed6-82b2-20fa987eb9e0",
+    "https://news.mit.edu/2025/new-platform-lets-anyone-rapidly-prototype-large-sturdy-interactive-structures-0318",
+    "https://github.com/Creators-of-Create/Create",
+    "https://github.com/ConnallM/6dof-arm",
+    "https://solastrius.github.io/CreateAvionics/"
+  ],
+  "terms": [
+    {
+      "id": "mcrobot-t-0001",
+      "label": "locomotion",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0002",
+      "label": "gait",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": [
+        "mcrobot-t-0004"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0003",
+      "label": "relative configuration",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0004",
+      "label": "mechanical cycle",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": [
+        "mcrobot-t-0002"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0005",
+      "label": "observer feedback",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0006",
+      "label": "translation invariant",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0007",
+      "label": "orthogonal locomotion",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0008",
+      "label": "engine selection",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0009",
+      "label": "interlock",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0010",
+      "label": "obstacle avoidance",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0011",
+      "label": "contact sensing",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": [
+        "mcrobot-t-0039"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0012",
+      "label": "recovery maneuver",
+      "aliases": [],
+      "category": "How can a machine made of pistons move itself when a piston cannot push its own body?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0013",
+      "label": "selective adhesion",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": [
+        "mcrobot-t-0014"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0014",
+      "label": "movable group",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": [
+        "mcrobot-t-0013"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0015",
+      "label": "push limit",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": [
+        "mcrobot-t-0018"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0016",
+      "label": "distributed actuation",
+      "aliases": [],
+      "category": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0017",
+      "label": "extension engine",
+      "aliases": [],
+      "category": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0018",
+      "label": "load partition",
+      "aliases": [],
+      "category": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "related_ids": [
+        "mcrobot-t-0015"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0019",
+      "label": "gripper",
+      "aliases": [],
+      "category": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "related_ids": [
+        "mcrobot-t-0020"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0020",
+      "label": "handoff",
+      "aliases": [],
+      "category": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "related_ids": [
+        "mcrobot-t-0019"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0021",
+      "label": "selective coupling",
+      "aliases": [],
+      "category": "Why don't enormous slime-block machines tear themselves apart or try to drag every nearby block along with them?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0022",
+      "label": "linear actuator",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0023",
+      "label": "workspace",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0024",
+      "label": "prismatic joint",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0025",
+      "label": "triple piston extender",
+      "aliases": [
+        "TPE"
+      ],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0026",
+      "label": "sequencing",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0027",
+      "label": "reachability",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0028",
+      "label": "flush door",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0029",
+      "label": "seamless door",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0030",
+      "label": "panel transport",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0031",
+      "label": "block transport",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0032",
+      "label": "handoff sequence",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0033",
+      "label": "collision constraint",
+      "aliases": [],
+      "category": "What kinds of robotic arms can we make out of pistons that only extend a single block?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0034",
+      "label": "sensor placement",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0035",
+      "label": "observability",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0036",
+      "label": "local observation",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0037",
+      "label": "motion feedback",
+      "aliases": [],
+      "category": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0038",
+      "label": "timeout",
+      "aliases": [],
+      "category": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0039",
+      "label": "stall detection",
+      "aliases": [],
+      "category": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "related_ids": [
+        "mcrobot-t-0011"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0040",
+      "label": "docking station",
+      "aliases": [],
+      "category": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0041",
+      "label": "automatic reversal",
+      "aliases": [],
+      "category": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0042",
+      "label": "arrival event",
+      "aliases": [],
+      "category": "How much can a Minecraft robot learn about its surroundings using only blocks that emit Redstone signals?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0043",
+      "label": "material handling",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0044",
+      "label": "conveyor",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0045",
+      "label": "cargo representation",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0046",
+      "label": "entity transport",
+      "aliases": [],
+      "category": "How can a Minecraft machine move materials continuously when pistons only move in discrete strokes?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0047",
+      "label": "rectified motion",
+      "aliases": [],
+      "category": "How can a Minecraft machine move materials continuously when pistons only move in discrete strokes?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0048",
+      "label": "throughput",
+      "aliases": [],
+      "category": "How can a Minecraft machine move materials continuously when pistons only move in discrete strokes?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0049",
+      "label": "terrain modification",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0050",
+      "label": "mobile excavation",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0051",
+      "label": "machine envelope",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0052",
+      "label": "quarry architecture",
+      "aliases": [],
+      "category": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0053",
+      "label": "coverage planning",
+      "aliases": [],
+      "category": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0054",
+      "label": "subsystem interface",
+      "aliases": [],
+      "category": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0055",
+      "label": "bridge deployment",
+      "aliases": [],
+      "category": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0056",
+      "label": "block placement",
+      "aliases": [],
+      "category": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0057",
+      "label": "payload inventory",
+      "aliases": [],
+      "category": "How can a Minecraft machine move through terrain while changing the terrain ahead of itself?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0058",
+      "label": "self-reconfiguration",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0059",
+      "label": "modular robotics",
+      "aliases": [
+        "modular self-reconfigurable robotics"
+      ],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0060",
+      "label": "embodied control",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0061",
+      "label": "module docking",
+      "aliases": [],
+      "category": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "related_ids": [
+        "mcrobot-t-0062"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0062",
+      "label": "coupling interface",
+      "aliases": [],
+      "category": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "related_ids": [
+        "mcrobot-t-0061"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0063",
+      "label": "reconfiguration graph",
+      "aliases": [],
+      "category": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0064",
+      "label": "self-replication",
+      "aliases": [],
+      "category": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0065",
+      "label": "assembly closure",
+      "aliases": [],
+      "category": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0066",
+      "label": "oriented placement",
+      "aliases": [],
+      "category": "Could a Minecraft robot change its own body, dock with another robot, or construct another machine?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0067",
+      "label": "mechanism synthesis",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0068",
+      "label": "quality diversity",
+      "aliases": [
+        "QD"
+      ],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": [
+        "mcrobot-t-0074"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0069",
+      "label": "stepping stone",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0070",
+      "label": "discrete state search",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": [
+        "mcrobot-t-0071"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0071",
+      "label": "transition model",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": [
+        "mcrobot-t-0070"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0072",
+      "label": "collision checking",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0073",
+      "label": "fitness landscape",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0074",
+      "label": "behavior descriptor",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": [
+        "mcrobot-t-0068"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0075",
+      "label": "evolutionary robotics",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0076",
+      "label": "behavioral certificate",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0077",
+      "label": "cycle detection",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": [
+        "mcrobot-t-0093"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0078",
+      "label": "component tracking",
+      "aliases": [],
+      "category": "Could software discover an ingenious piston mechanism that a human Minecraft engineer has never built?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0079",
+      "label": "physical analogue",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0080",
+      "label": "substrate",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0081",
+      "label": "action set",
+      "aliases": [],
+      "category": "What kinds of robots and mechanical inventions can we build when the entire physical world is made of Minecraft blocks?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0082",
+      "label": "lattice locomotion",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0083",
+      "label": "inchworm robot",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0084",
+      "label": "anchor",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0085",
+      "label": "pivot move",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": [
+        "mcrobot-t-0086"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0086",
+      "label": "orientation state",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": [
+        "mcrobot-t-0085"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0087",
+      "label": "reconfiguration planning",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0088",
+      "label": "inverse kinematics",
+      "aliases": [
+        "IK"
+      ],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0089",
+      "label": "reference frame",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0090",
+      "label": "self-collision",
+      "aliases": [],
+      "category": "What changes if we take Minecraft's block-based robotics ideas into a physical laboratory or add actual rotating joints to Minecraft?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0091",
+      "label": "shuttle",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0092",
+      "label": "fault recovery",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0093",
+      "label": "cycle invariant",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": [
+        "mcrobot-t-0077"
+      ]
+    },
+    {
+      "id": "mcrobot-t-0094",
+      "label": "pick-and-place",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0095",
+      "label": "motion planning",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0096",
+      "label": "reset",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0097",
+      "label": "modular extension",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0098",
+      "label": "synchronization",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0099",
+      "label": "load invariant",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0100",
+      "label": "design automation",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0101",
+      "label": "differential testing",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    },
+    {
+      "id": "mcrobot-t-0102",
+      "label": "search grammar",
+      "aliases": [],
+      "category": "What mechanical builds would prove that I can compose Minecraft's motion, sensing and attachment mechanisms into useful robots?",
+      "related_ids": []
+    }
+  ],
+  "redirects": {}
+}
