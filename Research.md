@@ -1,6 +1,6 @@
 # Minecraft Redstone — research landscape
 
-Initial research survey, 2026-12-01. Links and descriptions are carried over from the preceding research survey; this is a discovery index, not an independently reproduced or benchmarked collection. Edition/version compatibility and individual claims should be checked when pursuing each source.
+Initial research survey, 2026-12-01. Links and descriptions are carried over from the preceding research survey;
 
 ## 1. Academic research directly involving Redstone
 
