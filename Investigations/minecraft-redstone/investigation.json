@@ -1,0 +1,1080 @@
+{
+  "id": "minecraft-redstone",
+  "title": "Minecraft Redstone — What machines can we discover inside a block world?",
+  "source_folder": "https://github.com/JadanPoll/Frontier.Minecraft_Redstone",
+  "sources": [
+    {
+      "id": "mechanics",
+      "title": "Redstone mechanics",
+      "url": "https://minecraft.wiki/w/Redstone_mechanics",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "updates",
+      "title": "Block updates",
+      "url": "https://minecraft.wiki/w/Block_update",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "qc",
+      "title": "Quasi-connectivity",
+      "url": "https://minecraft.wiki/w/Tutorial:Quasi-connectivity",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "mojang",
+      "title": "Mojang: experimental Redstone update ordering",
+      "url": "https://www.minecraft.net/en-us/article/minecraft-snapshot-24w33a",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "comparator",
+      "title": "Redstone comparator",
+      "url": "https://minecraft.wiki/w/Redstone_comparator",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "transmission",
+      "title": "Redstone transmission circuits",
+      "url": "https://minecraft.wiki/w/Redstone_circuits/Transmission",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "memory",
+      "title": "Redstone memory circuits",
+      "url": "https://minecraft.wiki/w/Redstone_circuits/Memory",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "observer",
+      "title": "Observer",
+      "url": "https://minecraft.wiki/w/Observer",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "piston",
+      "title": "Piston",
+      "url": "https://minecraft.wiki/w/Piston",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "fly",
+      "title": "Flying machines",
+      "url": "https://minecraft.wiki/w/Tutorial:Flying_machines",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "hopper",
+      "title": "Hopper",
+      "url": "https://minecraft.wiki/w/Hopper",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "sorter",
+      "title": "Hopper sorting",
+      "url": "https://minecraft.wiki/w/Tutorial:Item_sorting",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "crafter",
+      "title": "Crafter automation",
+      "url": "https://minecraft.wiki/w/Tutorial:Crafter",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "storage",
+      "title": "Storage Catalog",
+      "url": "https://storagecatalog.org/",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "chunks",
+      "title": "Chunk loading",
+      "url": "https://minecraft.wiki/w/Chunk",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "pershing",
+      "title": "PERSHING placement and routing",
+      "url": "https://github.com/qmn/pershing",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "redpiler",
+      "title": "Redpiler documentation",
+      "url": "https://github.com/MCHPR/MCHPRS/blob/master/docs/Redpiler.md",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "mchprs",
+      "title": "Minecraft High Performance Redstone Server",
+      "url": "https://github.com/MCHPR/MCHPRS",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft in Minecraft demonstration",
+      "url": "https://www.youtube.com/watch?v=-BP7DhHTU-I",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "craftgpt",
+      "title": "CraftGPT implementation",
+      "url": "https://github.com/sammyuri/craftgpt",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "evo",
+      "title": "Evolving Flying Machines in Minecraft Using Quality Diversity",
+      "url": "https://arxiv.org/abs/2302.00782",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "sci",
+      "title": "SciCrafter benchmark",
+      "url": "https://scicrafter-bench.github.io/",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "ore",
+      "title": "Open Redstone Engineers",
+      "url": "https://discourse.openredstone.org/",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "verify",
+      "title": "Redstone Verify",
+      "url": "https://github.com/formalized-si/redstone-verify",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    },
+    {
+      "id": "alternate",
+      "title": "Alternate Current",
+      "url": "https://github.com/SpaceWalkerRS/alternate-current",
+      "role": "Research and mechanism reference; see reference guide for evidence scope"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RS-ROOT",
+      "question": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "answer": [
+        "Redstone dust, block updates, inventories and moving structures are computational resources, not merely imitations of electronic components. This investigation starts from their peculiar behavior, then builds toward computers, factories, self-moving machines and automated discovery. Java and Bedrock must be distinguished; no builds here have yet been experimentally certified."
+      ],
+      "entry": false
+    },
+    {
+      "id": "RS-LAWS",
+      "question": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "term_ids": [
+        "redstone-t-0001",
+        "redstone-t-0002",
+        "redstone-t-0003",
+        "redstone-t-0004"
+      ],
+      "answer": [
+        "A block's power condition, its scheduled work and the notifications that cause it to reevaluate are different things. A still image can conceal a pending update or a history-dependent state. This makes the game an unusually concrete setting for investigating event-driven systems."
+      ],
+      "references": [
+        {
+          "source_id": "mechanics",
+          "ref": "Power and updates",
+          "level": "directional"
+        },
+        {
+          "source_id": "updates",
+          "ref": "Update ordering",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-QC",
+      "question": "Why can a piston receive power from diagonally above it, yet refuse to move until I place a block nearby?",
+      "term_ids": [
+        "redstone-t-0005",
+        "redstone-t-0006",
+        "redstone-t-0007"
+      ],
+      "answer": [
+        "In Java Edition, quasi-connectivity can make a piston eligible to activate through the position above it. Eligibility does not guarantee that the piston has received a notification to reevaluate. An adjacent block change can therefore trigger an apparently delayed response.",
+        "Build a piston arrangement with a source that satisfies quasi-connectivity but does not send the necessary update. Record whether it extends before and after placing a nearby inert block. Separate changing power from changing notification delivery."
+      ],
+      "references": [
+        {
+          "source_id": "qc",
+          "ref": "Update-based activation",
+          "level": "directional"
+        },
+        {
+          "source_id": "updates",
+          "ref": "Neighbor updates",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-LAWS"
+    },
+    {
+      "id": "RS-ROTATE",
+      "question": "Why might rotating a working Redstone machine by 90 degrees make it fail?",
+      "term_ids": [
+        "redstone-t-0008",
+        "redstone-t-0009",
+        "redstone-t-0010"
+      ],
+      "answer": [
+        "Two signals scheduled in the same game tick need not be processed simultaneously. Some Minecraft versions and configurations have orientation-sensitive update ordering. Mojang's 2024 experimental wire changes explicitly attempted to reduce that dependence.",
+        "Use an arrangement with competing updates; rotate and mirror it, reset the initial state, and compare outputs. Pin the version and experiment toggle. Do not assume every rotated circuit differs or that the 2024 experiment describes current defaults."
+      ],
+      "references": [
+        {
+          "source_id": "mojang",
+          "ref": "Experimental Redstone changes",
+          "level": "directional"
+        },
+        {
+          "source_id": "updates",
+          "ref": "Update ordering",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-LAWS"
+    },
+    {
+      "id": "RS-PULSE",
+      "question": "Can a one-tick observer pulse change a sticky piston's memory of which block it is holding?",
+      "term_ids": [
+        "redstone-t-0011",
+        "redstone-t-0012",
+        "redstone-t-0013"
+      ],
+      "answer": [
+        "In Java Edition, sufficiently short pulses can cause sticky pistons to leave a pushed block behind rather than pull it back. A short pulse is not simply a scaled-down long pulse: it can select a different mechanical operation.",
+        "Compare pulse durations and initial piston states in one pinned version. This gives a route to compact toggles, but the timing behavior should not be assumed portable to Bedrock."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Sticky piston behavior",
+          "level": "directional"
+        },
+        {
+          "source_id": "observer",
+          "ref": "Pulse behavior",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-LAWS"
+    },
+    {
+      "id": "RS-SIGNALS",
+      "question": "What can a Minecraft wire do besides represent on and off?",
+      "term_ids": [
+        "redstone-t-0014",
+        "redstone-t-0015",
+        "redstone-t-0016"
+      ],
+      "answer": [
+        "Dust carries sixteen discrete strengths, from 0 through 15. The strengths can represent a number rather than a Boolean. Distance, merging paths and comparisons then become operations on the representation, although the state is discrete rather than continuously analog."
+      ],
+      "references": [
+        {
+          "source_id": "transmission",
+          "ref": "Analog transmission",
+          "level": "directional"
+        },
+        {
+          "source_id": "comparator",
+          "ref": "Signal comparison",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-DECAY",
+      "question": "Can the distance a Redstone signal travels along dust calculate a number for me?",
+      "term_ids": [
+        "redstone-t-0017",
+        "redstone-t-0018",
+        "redstone-t-0019"
+      ],
+      "answer": [
+        "Under ordinary wire conditions, a strength s propagated across d attenuation steps becomes max(0,s-d). A wire fed by several sources can reflect the strongest surviving contribution. Geometry can therefore implement saturating subtraction and threshold tests.",
+        "Try feeding a straight dust line from a variable-strength source, recording the first unpowered position. Then add a source at the other end and predict the resulting strength profile before measuring it."
+      ],
+      "references": [
+        {
+          "source_id": "mechanics",
+          "ref": "Redstone dust",
+          "level": "directional"
+        },
+        {
+          "source_id": "transmission",
+          "ref": "Signal strength transmission",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SIGNALS"
+    },
+    {
+      "id": "RS-FOURBITS",
+      "question": "Can I send four bits down one Redstone wire without losing the number on the way?",
+      "term_ids": [
+        "redstone-t-0020",
+        "redstone-t-0021",
+        "redstone-t-0022"
+      ],
+      "answer": [
+        "Sixteen distinguishable levels suffice to represent four bits. A normal repeater restores a nonzero input to full strength, destroying that encoding. A comparator-based transmission scheme can instead preserve or intentionally transform the strength.",
+        "Compare the footprint and latency of four Boolean lines against one strength-coded line with encoding, transmission and decoding included. The wire alone is not the whole cost."
+      ],
+      "references": [
+        {
+          "source_id": "transmission",
+          "ref": "Analog comparator wire",
+          "level": "directional"
+        },
+        {
+          "source_id": "comparator",
+          "ref": "Transmission",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SIGNALS"
+    },
+    {
+      "id": "RS-MATH",
+      "question": "Could I build a calculator in Minecraft that subtracts numbers with a single comparator?",
+      "term_ids": [
+        "redstone-t-0023",
+        "redstone-t-0024",
+        "redstone-t-0025"
+      ],
+      "answer": [
+        "In subtraction mode the comparator's output is max(0, rear − max(left,right)). With the unused side unpowered, it directly computes a nonnegative difference between two encoded values.",
+        "The interesting obstruction is negative results and overflow. A separate sign bit, reversed subtraction or a multi-digit representation is needed to express general arithmetic. Investigate whether a hybrid strength/binary machine outperforms a pure Boolean design."
+      ],
+      "references": [
+        {
+          "source_id": "comparator",
+          "ref": "Subtraction mode",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SIGNALS"
+    },
+    {
+      "id": "RS-CHEST",
+      "question": "Can the number of items inside a chest become part of a calculation?",
+      "term_ids": [
+        "redstone-t-0026",
+        "redstone-t-0027",
+        "redstone-t-0028"
+      ],
+      "answer": [
+        "A comparator maps container fullness to a quantized signal. For an ordinary nonempty container with N slots and normalized slot fullnesses f_i, the usual output is 1 + floor(14 × sum(f_i)/N); an empty container gives 0. Stack limits matter, so raw item count is not the universal variable.",
+        "This is a physical-to-logical transducer: a storage system can expose a threshold or a coarse measurement without enumerating its inventory. Choose a container size and item stack limit, then work out which item counts can be distinguished."
+      ],
+      "references": [
+        {
+          "source_id": "comparator",
+          "ref": "Measuring containers",
+          "level": "directional"
+        },
+        {
+          "source_id": "hopper",
+          "ref": "Inventory",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SIGNALS"
+    },
+    {
+      "id": "RS-STATE",
+      "question": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "term_ids": [
+        "redstone-t-0029",
+        "redstone-t-0030",
+        "redstone-t-0031"
+      ],
+      "answer": [
+        "A memory cell only needs distinguishable persistent states plus a way to write and read them. In Minecraft those states can be feedback signals, an item's location or the position of a movable block. Different media impose different costs for writing, reading and retaining state."
+      ],
+      "references": [
+        {
+          "source_id": "memory",
+          "ref": "Memory circuits",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Block movement",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-DROPPER",
+      "question": "Can two droppers remember a bit even when neither receives any Redstone power?",
+      "term_ids": [
+        "redstone-t-0032",
+        "redstone-t-0033",
+        "redstone-t-0034"
+      ],
+      "answer": [
+        "Place two droppers facing one another with a single transferable item in the pair. Which inventory holds the item can represent the bit, and comparators can read the state. Pulsing the appropriate dropper moves the item instead of maintaining an electrical feedback loop.",
+        "Investigate how to expose separate set and reset operations without accidentally toggling the state. Compare this with a torch latch under world save/reload."
+      ],
+      "references": [
+        {
+          "source_id": "memory",
+          "ref": "Dropper memory",
+          "level": "directional"
+        },
+        {
+          "source_id": "comparator",
+          "ref": "Container output",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-STATE"
+    },
+    {
+      "id": "RS-PISTONMEM",
+      "question": "Could a piston slide a whole word of memory into a different part of a Minecraft computer?",
+      "term_ids": [
+        "redstone-t-0035",
+        "redstone-t-0036",
+        "redstone-t-0037"
+      ],
+      "answer": [
+        "A movable block pattern can encode several bits. Pistons and adhesive blocks can physically transport some patterns, but the push limit, immovable blocks and read/write arrangement constrain the design. This is a candidate architecture, not a demonstrated faster RAM.",
+        "Try moving a small encoded word past fixed readers; measure transfer time, wiring cost and whether reading changes the word. Compare against addressing stationary cells."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Movement constraints",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Movable assemblies",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-STATE"
+    },
+    {
+      "id": "RS-COMPUTER",
+      "question": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "term_ids": [
+        "redstone-t-0038",
+        "redstone-t-0039",
+        "redstone-t-0040"
+      ],
+      "answer": [
+        "Separate in-world latency from wall-clock simulation cost. The machine's logic, encoded data, display and signal paths determine tick latency; the server determines how many ticks can be executed per second. Improving one does not necessarily improve the other."
+      ],
+      "references": [
+        {
+          "source_id": "ore",
+          "ref": "Computational Redstone designs",
+          "level": "directional"
+        },
+        {
+          "source_id": "mchprs",
+          "ref": "Accelerated execution",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-CARRY",
+      "question": "Can a Redstone adder carry a bit across an entire word without waiting for each previous bit to finish?",
+      "term_ids": [
+        "redstone-t-0041",
+        "redstone-t-0042",
+        "redstone-t-0043"
+      ],
+      "answer": [
+        "In a ripple design each carry waits for the preceding stage. A lookahead design computes whether groups generate or propagate a carry. In Redstone, the benefit depends on the actual dust distances, repeater delays and fanout of the physical implementation.",
+        "Compare two realizable 8-bit designs under the same tick convention and volume metric. Use carry-propagating input patterns, not only random inputs; count the worst time until outputs settle."
+      ],
+      "references": [
+        {
+          "source_id": "ore",
+          "ref": "Adder designs; locate examples",
+          "level": "directional"
+        },
+        {
+          "source_id": "transmission",
+          "ref": "Wire delay",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-COMPUTER"
+    },
+    {
+      "id": "RS-DISPLAY",
+      "question": "How did someone make a Redstone screen render a three-dimensional Minecraft world inside Minecraft?",
+      "term_ids": [
+        "redstone-t-0044",
+        "redstone-t-0045",
+        "redstone-t-0046"
+      ],
+      "answer": [
+        "Sammyuri's demonstration reports a fully rendered 8×8×8 inner world with gameplay mechanics. This requires more than a CPU: an inner world representation, interaction logic, graphics computation and a screen must cooperate.",
+        "Trace the working implementation from a player input to a changed pixel. Distinguish architectural claims in the demonstration from hypotheses about its exact rendering algorithm. The project is an existence proof, not proof that an ordinary vanilla tick rate is playable."
+      ],
+      "references": [
+        {
+          "source_id": "minecraft",
+          "ref": "Demonstration and description",
+          "level": "directional"
+        },
+        {
+          "source_id": "mchprs",
+          "ref": "Server acceleration",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-COMPUTER"
+    },
+    {
+      "id": "RS-LLM",
+      "question": "How can a language model with millions of parameters fit into a world made of Redstone blocks?",
+      "term_ids": [
+        "redstone-t-0047",
+        "redstone-t-0048",
+        "redstone-t-0049"
+      ],
+      "answer": [
+        "CraftGPT demonstrates that trained model inference can be represented by a physical Redstone machine. Parameters, numerical operations, intermediate state and token processing all have to be represented somehow. The repository notes that accelerated simulation is essential for useful wall-clock performance.",
+        "Inspect the implementation to find the actual weight encoding, numerical format and compute organization. Determine whether the dominant limitation is storage, arithmetic, communication or simulation cost before attempting an alternative architecture."
+      ],
+      "references": [
+        {
+          "source_id": "craftgpt",
+          "ref": "README and implementation",
+          "level": "directional"
+        },
+        {
+          "source_id": "mchprs",
+          "ref": "Accelerated execution",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-COMPUTER"
+    },
+    {
+      "id": "RS-SYNTH",
+      "question": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "term_ids": [
+        "redstone-t-0050",
+        "redstone-t-0051",
+        "redstone-t-0052"
+      ],
+      "answer": [
+        "PERSHING is an early working example of placing and routing a circuit from a logical representation. Redstone has unusual layout constraints: three-dimensional paths, directional ports, power attenuation, unwanted neighboring interactions and component-specific delays. A valid logical netlist is only part of the problem."
+      ],
+      "references": [
+        {
+          "source_id": "pershing",
+          "ref": "Repository and implementation",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-ROUTE",
+      "question": "How can two Redstone signals cross inside a compact circuit without powering each other?",
+      "term_ids": [
+        "redstone-t-0053",
+        "redstone-t-0054",
+        "redstone-t-0055"
+      ],
+      "answer": [
+        "Vertical separation, directional components and careful block choices can isolate paths. Unlike an abstract netlist edge, a physical route can modify adjacent blocks or require signal restoration. A router must model the relevant interaction envelope, not just occupied coordinates.",
+        "Build a crossing with four independent input combinations, then tile it next to copies. Check isolation, signal strength and latency before admitting it into a reusable routing library."
+      ],
+      "references": [
+        {
+          "source_id": "transmission",
+          "ref": "Vertical transmission",
+          "level": "directional"
+        },
+        {
+          "source_id": "pershing",
+          "ref": "Routing implementation",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SYNTH"
+    },
+    {
+      "id": "RS-LIFT",
+      "question": "If I download an enormous Redstone machine with no documentation, could software recover what its circuits do?",
+      "term_ids": [
+        "redstone-t-0056",
+        "redstone-t-0057",
+        "redstone-t-0058"
+      ],
+      "answer": [
+        "Redpiler demonstrates extraction of a directed weighted graph from a Minecraft world for accelerated execution. A graph is a useful intermediate representation, but recovering a human-level design such as an adder or register bank is a separate inference problem.",
+        "Start with a known adder, discard its labels, recover its ports and graph, then test candidate functional subgraphs. Dynamic pistons or inventories may require a different representation than a static wiring graph."
+      ],
+      "references": [
+        {
+          "source_id": "redpiler",
+          "ref": "Graph construction",
+          "level": "directional"
+        },
+        {
+          "source_id": "verify",
+          "ref": "Equivalence direction; inspect implementation",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SYNTH"
+    },
+    {
+      "id": "RS-SIM",
+      "question": "Can a Minecraft computer run far faster than Minecraft without changing what its circuitry computes?",
+      "term_ids": [
+        "redstone-t-0059",
+        "redstone-t-0060",
+        "redstone-t-0061"
+      ],
+      "answer": [
+        "A general Minecraft server simulates many things a static computer does not need. Redpiler extracts the relevant graph and runs it through a specialized backend. Removing spatial simulation overhead can preserve supported circuitry while avoiding repeated work.",
+        "The essential question is the boundary of the preserved behavior. A speedup on supported static logic does not establish equivalence for arbitrary moving or entity-based machines."
+      ],
+      "references": [
+        {
+          "source_id": "redpiler",
+          "ref": "Overview and backends",
+          "level": "directional"
+        },
+        {
+          "source_id": "mchprs",
+          "ref": "Supported operation",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-EVENT",
+      "question": "Why can changing one Redstone wire make a server do work on many blocks whose final states never change?",
+      "term_ids": [
+        "redstone-t-0062",
+        "redstone-t-0063",
+        "redstone-t-0064"
+      ],
+      "answer": [
+        "Propagation may trigger neighbor notifications, intermediate recalculations and cascaded updates. Counting only final changed blocks can underestimate the computation performed. A specialized engine may eliminate some redundant work while retaining required observable events.",
+        "Compare server profiles for stable and changing dust networks of equal size. Count block notifications, scheduled work and observable outputs; distinguish optimization from changes to ordering semantics."
+      ],
+      "references": [
+        {
+          "source_id": "updates",
+          "ref": "Notification behavior",
+          "level": "directional"
+        },
+        {
+          "source_id": "mojang",
+          "ref": "Experimental wire performance",
+          "level": "directional"
+        },
+        {
+          "source_id": "alternate",
+          "ref": "Alternative update algorithm; inspect source",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-SIM"
+    },
+    {
+      "id": "RS-MOTION",
+      "question": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "term_ids": [
+        "redstone-t-0065",
+        "redstone-t-0066",
+        "redstone-t-0067",
+        "redstone-t-0068"
+      ],
+      "answer": [
+        "Flying machines use pistons to move parts of their own assembly; slime or honey carries connected blocks, and observers or other triggers coordinate the next stroke. Motion can be a repeating sequence of configurations rather than a motor rotating continuously.",
+        "An ideal repeatable step can continue in unobstructed, simulated space, not literally forever under world and chunk limits."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Flying machine designs",
+          "level": "directional"
+        },
+        {
+          "source_id": "observer",
+          "ref": "Movement detection",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-TWELVE",
+      "question": "How can a flying machine move a structure bigger than the number of blocks one piston is allowed to push?",
+      "term_ids": [
+        "redstone-t-0069",
+        "redstone-t-0070",
+        "redstone-t-0071"
+      ],
+      "answer": [
+        "A piston cannot push an arbitrarily large connected payload; the standard limit is twelve movable blocks. Larger moving structures can divide work among staged engines with distinct movable groups. Slime and honey do not adhere to one another, enabling selective coupling.",
+        "Sketch a two-stage structure, count each stroke's connected load, and test whether every intermediate configuration remains movable. Adding pistons alone does not establish that the sequence works."
+      ],
+      "references": [
+        {
+          "source_id": "piston",
+          "ref": "Push constraints",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Flying machine designs",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-MOTION"
+    },
+    {
+      "id": "RS-CHUNK",
+      "question": "What happens if my flying machine travels into a part of the Minecraft world that nobody is simulating?",
+      "term_ids": [
+        "redstone-t-0072",
+        "redstone-t-0073",
+        "redstone-t-0074"
+      ],
+      "answer": [
+        "A machine's components need appropriate chunk simulation to progress. Crossing a loading boundary can suspend its operation, possibly with different parts of the structure subject to different simulation conditions. Exact behavior depends on edition, server and version.",
+        "Test the same flyer entirely inside active chunks and across the edge, recording positions and whether loading the region again resumes a valid cycle. Treat chunk-loading solutions as a separate investigation."
+      ],
+      "references": [
+        {
+          "source_id": "chunks",
+          "ref": "Loading and ticking; source to inspect",
+          "level": "directional"
+        },
+        {
+          "source_id": "fly",
+          "ref": "Operational constraints",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-MOTION"
+    },
+    {
+      "id": "RS-FACTORY",
+      "question": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "term_ids": [
+        "redstone-t-0075",
+        "redstone-t-0076",
+        "redstone-t-0077"
+      ],
+      "answer": [
+        "Item movement, classification, inventory sensing and crafting are distinct operations. Hoppers and comparators can coordinate storage; crafters can perform supported recipes. A request-driven factory must also represent demand, missing ingredients and completion, rather than merely run continuously."
+      ],
+      "references": [
+        {
+          "source_id": "hopper",
+          "ref": "Item transport",
+          "level": "directional"
+        },
+        {
+          "source_id": "crafter",
+          "ref": "Crafter designs",
+          "level": "directional"
+        },
+        {
+          "source_id": "storage",
+          "ref": "Storage designs; explore catalog",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-SORT",
+      "question": "How can a hopper distinguish a diamond from dirt when a comparator only sees how full the hopper is?",
+      "term_ids": [
+        "redstone-t-0078",
+        "redstone-t-0079",
+        "redstone-t-0080"
+      ],
+      "answer": [
+        "An item filter exploits stack compatibility. Occupy slots with reserved fillers and a stack of the desired item; matching items can join that stack, while others cannot enter the full set of slots. The comparator detects the resulting change in fullness, not the item's identity directly.",
+        "For a standard 64-stack filter, 41 target items plus four single fillers gives strength 2, while one more target item gives 3. The hopper drain can be unlocked at that threshold. Inspect a concrete design before building; filler choice and output topology matter."
+      ],
+      "references": [
+        {
+          "source_id": "sorter",
+          "ref": "Stackable item sorter",
+          "level": "directional"
+        },
+        {
+          "source_id": "comparator",
+          "ref": "Container formula",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-FACTORY"
+    },
+    {
+      "id": "RS-OVERFLOW",
+      "question": "Why can a full chest break the item sorters next to it, and how do I keep that from happening?",
+      "term_ids": [
+        "redstone-t-0081",
+        "redstone-t-0082",
+        "redstone-t-0083"
+      ],
+      "answer": [
+        "If items back up into a filter hopper, its comparator can emit a stronger signal than normal. A shared or insufficiently isolated dust path may then activate a neighboring slice. Overflow-safe designs limit the maximum signal or isolate neighboring circuitry.",
+        "Flood one sorting lane while its output chest is blocked and keep feeding a different item through the adjacent lane. Test for lost filters and misrouted items, not merely normal throughput."
+      ],
+      "references": [
+        {
+          "source_id": "sorter",
+          "ref": "Overflow-safe designs",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-FACTORY"
+    },
+    {
+      "id": "RS-CRAFT",
+      "question": "How could a Minecraft machine decide when it has enough ingredients to craft a pickaxe without wasting anything?",
+      "term_ids": [
+        "redstone-t-0084",
+        "redstone-t-0085",
+        "redstone-t-0086"
+      ],
+      "answer": [
+        "A crafter's slot configuration and inventory determine whether a recipe can be produced when pulsed. The surrounding machine must supply appropriate ingredients in the required slots and avoid premature pulses or excess delivery.",
+        "Start with one fixed recipe and distinct ingredient supplies. A slot-occupancy signal alone cannot prove the ingredients are correct. Test uneven supply, full output and multiple requests before generalizing to arbitrary recipes."
+      ],
+      "references": [
+        {
+          "source_id": "crafter",
+          "ref": "Crafter designs",
+          "level": "directional"
+        },
+        {
+          "source_id": "hopper",
+          "ref": "Insertion behavior",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-FACTORY"
+    },
+    {
+      "id": "RS-DISCOVERY",
+      "question": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "term_ids": [
+        "redstone-t-0087",
+        "redstone-t-0088",
+        "redstone-t-0089"
+      ],
+      "answer": [
+        "SciCrafter turns the discovery-to-application loop into parameterized circuit tasks. Evolutionary flying-machine research demonstrates a complementary method: evaluate generated structures and retain useful or diverse behavior. Discovering a law, retrieving a design and constructing a new working artifact are distinguishable capabilities."
+      ],
+      "references": [
+        {
+          "source_id": "sci",
+          "ref": "Benchmark tasks",
+          "level": "directional"
+        },
+        {
+          "source_id": "evo",
+          "ref": "Abstract and method direction",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-BLACKBOX",
+      "question": "If I hid the Minecraft wiki from an AI, what experiments would let it discover why a powered piston sometimes does nothing?",
+      "term_ids": [
+        "redstone-t-0090",
+        "redstone-t-0091",
+        "redstone-t-0092"
+      ],
+      "answer": [
+        "A single failed extension cannot distinguish missing power, a blocked piston or a missing update. A discriminating experiment holds the geometry and power condition fixed while varying a nearby notification, then varies the power source and obstruction independently.",
+        "Have the agent predict the next observation before it intervenes. Evaluate its recovered rule on unseen geometries; the goal is transferable causal understanding rather than memorizing one successful construction."
+      ],
+      "references": [
+        {
+          "source_id": "qc",
+          "ref": "Update-based activation",
+          "level": "directional"
+        },
+        {
+          "source_id": "sci",
+          "ref": "Discover and apply tasks",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-DISCOVERY"
+    },
+    {
+      "id": "RS-EVOLVE",
+      "question": "Could evolution discover a flying machine that doesn't resemble the ones Redstone engineers usually build?",
+      "term_ids": [
+        "redstone-t-0093",
+        "redstone-t-0094",
+        "redstone-t-0095"
+      ],
+      "answer": [
+        "The quality-diversity study reports evolving flying machines using a programmatic Minecraft environment. Search can retain behaviorally varied candidates rather than only the single highest-scoring one. A representation must permit interacting components to emerge together.",
+        "Reward actual repeatable displacement rather than any single block moving once. Compare novelty-based search with fitness-only search under the same evaluation budget. Inspect the paper before choosing its exact encoding or descriptors."
+      ],
+      "references": [
+        {
+          "source_id": "evo",
+          "ref": "Abstract and experimental methods",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-DISCOVERY"
+    },
+    {
+      "id": "RS-TACIT",
+      "question": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "answer": [
+        "These applied investigations compose mechanisms across the tree. They are proposed challenges with starting methods and acceptance evidence, not completed experiments."
+      ],
+      "parent_id": "RS-ROOT"
+    },
+    {
+      "id": "RS-TACIT-DEBUG",
+      "question": "My Java Redstone computer works one instruction at a time but fails at full clock speed. How would I find the first incorrect signal?",
+      "term_ids": [
+        "redstone-t-0096",
+        "redstone-t-0097",
+        "redstone-t-0098"
+      ],
+      "answer": [
+        "Choose a repeatable failing program and record state after each instruction at slow speed. At full speed, compare architectural state at matching instruction boundaries and locate the first mismatch. Probe the responsible write-enable, data and carry paths at game-tick resolution.",
+        "Vary the clock period and isolate the implicated circuit. A repair must preserve the correct trace across the failing program, worst-case carry inputs and normal workloads; merely slowing everything down is a baseline, not necessarily the desired design."
+      ],
+      "references": [
+        {
+          "source_id": "updates",
+          "ref": "Timing and update semantics",
+          "level": "directional"
+        },
+        {
+          "source_id": "ore",
+          "ref": "Computational designs",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-TACIT"
+    },
+    {
+      "id": "RS-TACIT-FACTORY",
+      "question": "Can I build a Minecraft warehouse that fulfills a request even if one sorting lane is full and ingredients arrive out of order?",
+      "term_ids": [
+        "redstone-t-0099",
+        "redstone-t-0100",
+        "redstone-t-0101"
+      ],
+      "answer": [
+        "Specify a small set of items and one craftable product. Compose overflow-safe filters, inventory thresholds, a demand latch and controlled crafter inputs. Record requested, delivered and remaining item counts. A request must either complete or expose the missing ingredient or blocked output.",
+        "Deliberately block one chest, reorder supplies and make overlapping requests. Recover without corrupting other filter lanes or silently losing items. Expand only once this flow works."
+      ],
+      "references": [
+        {
+          "source_id": "sorter",
+          "ref": "Overflow-safe filters",
+          "level": "directional"
+        },
+        {
+          "source_id": "crafter",
+          "ref": "Crafting",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-TACIT"
+    },
+    {
+      "id": "RS-TACIT-COMPILE",
+      "question": "Can I turn an eight-bit counter written as code into a Minecraft schematic, then prove it counts correctly in the actual game?",
+      "term_ids": [
+        "redstone-t-0102",
+        "redstone-t-0103",
+        "redstone-t-0104"
+      ],
+      "answer": [
+        "Start with an existing synthesis/placement tool rather than inventing one. Define reset and increment timing, export a physical implementation and exercise reset, carry transitions and wraparound under a pinned game version. A graph-level proof can establish the abstract transition function but cannot alone establish that the world implements it.",
+        "For an eight-bit counter the full 256-state cycle is cheap to check. Compare physical observations against the model; any mismatch should identify whether encoding, routing, update order or reset behavior is responsible."
+      ],
+      "references": [
+        {
+          "source_id": "pershing",
+          "ref": "Placement/routing; sequential support must be checked",
+          "level": "directional"
+        },
+        {
+          "source_id": "redpiler",
+          "ref": "Graph execution",
+          "level": "directional"
+        },
+        {
+          "source_id": "verify",
+          "ref": "Formal checking; inspect tool",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-TACIT"
+    },
+    {
+      "id": "RS-TACIT-FLY",
+      "question": "Can I make a Minecraft flying machine cross a gap, stop at a station, and return without anyone touching it?",
+      "term_ids": [
+        "redstone-t-0105",
+        "redstone-t-0106",
+        "redstone-t-0107"
+      ],
+      "answer": [
+        "Use an existing bidirectional flyer as a baseline, then specify the station's detection, reversal trigger and safe departure conditions. Verify that every push satisfies the block limit and that the opposite engine cannot fire prematurely.",
+        "Measure repeatable round trips with obstacles absent, then test a blocked arrival and a paused simulation. Separate the flight mechanism from station logic and chunk-loading assumptions."
+      ],
+      "references": [
+        {
+          "source_id": "fly",
+          "ref": "Bidirectional designs",
+          "level": "directional"
+        },
+        {
+          "source_id": "piston",
+          "ref": "Movement rules",
+          "level": "directional"
+        },
+        {
+          "source_id": "chunks",
+          "ref": "Loading; source to inspect",
+          "level": "directional"
+        }
+      ],
+      "parent_id": "RS-TACIT"
+    }
+  ]
+}

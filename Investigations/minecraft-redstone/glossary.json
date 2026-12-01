@@ -1,0 +1,844 @@
+{
+  "schema_version": "1.0",
+  "domain_id": "minecraft-redstone",
+  "title": "Minecraft Redstone — technical vocabulary",
+  "id_policy": "Assign IDs once; preserve across renames and additions. Aliases identify the same concept.",
+  "related_ids_semantics": "Related concepts, not synonyms.",
+  "source_vocabularies": [
+    "https://minecraft.wiki/w/Redstone_mechanics",
+    "https://minecraft.wiki/w/Block_update",
+    "https://minecraft.wiki/w/Tutorial:Quasi-connectivity",
+    "https://www.minecraft.net/en-us/article/minecraft-snapshot-24w33a",
+    "https://minecraft.wiki/w/Redstone_comparator",
+    "https://minecraft.wiki/w/Redstone_circuits/Transmission",
+    "https://minecraft.wiki/w/Redstone_circuits/Memory",
+    "https://minecraft.wiki/w/Observer",
+    "https://minecraft.wiki/w/Piston",
+    "https://minecraft.wiki/w/Tutorial:Flying_machines",
+    "https://minecraft.wiki/w/Hopper",
+    "https://minecraft.wiki/w/Tutorial:Item_sorting",
+    "https://minecraft.wiki/w/Tutorial:Crafter",
+    "https://storagecatalog.org/",
+    "https://minecraft.wiki/w/Chunk",
+    "https://github.com/qmn/pershing",
+    "https://github.com/MCHPR/MCHPRS/blob/master/docs/Redpiler.md",
+    "https://github.com/MCHPR/MCHPRS",
+    "https://www.youtube.com/watch?v=-BP7DhHTU-I",
+    "https://github.com/sammyuri/craftgpt",
+    "https://arxiv.org/abs/2302.00782",
+    "https://scicrafter-bench.github.io/",
+    "https://discourse.openredstone.org/",
+    "https://github.com/formalized-si/redstone-verify",
+    "https://github.com/SpaceWalkerRS/alternate-current"
+  ],
+  "terms": [
+    {
+      "id": "redstone-t-0001",
+      "label": "block update",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0002",
+      "label": "game tick",
+      "aliases": [
+        "GT"
+      ],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0003",
+      "label": "scheduled tick",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0004",
+      "label": "block state",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0005",
+      "label": "quasi-connectivity",
+      "aliases": [
+        "QC"
+      ],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": [
+        "redstone-t-0006"
+      ]
+    },
+    {
+      "id": "redstone-t-0006",
+      "label": "neighbor update",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": [
+        "redstone-t-0005"
+      ]
+    },
+    {
+      "id": "redstone-t-0007",
+      "label": "piston",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0008",
+      "label": "update order",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0009",
+      "label": "race condition",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0010",
+      "label": "orientation dependence",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0011",
+      "label": "observer pulse",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0012",
+      "label": "sticky piston",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0013",
+      "label": "block dropping",
+      "aliases": [],
+      "category": "Why can a Minecraft machine behave differently even when every visible Redstone block seems to be in the right place?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0014",
+      "label": "signal strength",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0023",
+        "redstone-t-0017"
+      ]
+    },
+    {
+      "id": "redstone-t-0015",
+      "label": "multivalued logic",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0016",
+      "label": "analog redstone",
+      "aliases": [
+        "strength-coded redstone"
+      ],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0017",
+      "label": "signal attenuation",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": [
+        "redstone-t-0014"
+      ]
+    },
+    {
+      "id": "redstone-t-0018",
+      "label": "saturating subtraction",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0019",
+      "label": "maximum",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0020",
+      "label": "binary encoding",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0021",
+      "label": "comparator wire",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0022",
+      "label": "repeater",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0023",
+      "label": "comparator subtraction",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": [
+        "redstone-t-0014"
+      ]
+    },
+    {
+      "id": "redstone-t-0024",
+      "label": "sign representation",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0025",
+      "label": "radix 16",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0026",
+      "label": "container fullness",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": [
+        "redstone-t-0027"
+      ]
+    },
+    {
+      "id": "redstone-t-0027",
+      "label": "quantization",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": [
+        "redstone-t-0026"
+      ]
+    },
+    {
+      "id": "redstone-t-0028",
+      "label": "stack limit",
+      "aliases": [],
+      "category": "What can a Minecraft wire do besides represent on and off?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0029",
+      "label": "memory cell",
+      "aliases": [
+        "storage cell"
+      ],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0030"
+      ]
+    },
+    {
+      "id": "redstone-t-0030",
+      "label": "mechanical memory",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0029"
+      ]
+    },
+    {
+      "id": "redstone-t-0031",
+      "label": "feedback",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0032",
+      "label": "dropper memory",
+      "aliases": [],
+      "category": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0033",
+      "label": "readout",
+      "aliases": [],
+      "category": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0034",
+      "label": "set/reset latch",
+      "aliases": [],
+      "category": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0035",
+      "label": "movable memory",
+      "aliases": [],
+      "category": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0036",
+      "label": "shift register",
+      "aliases": [],
+      "category": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0037",
+      "label": "piston push limit",
+      "aliases": [
+        "12-block push limit"
+      ],
+      "category": "Can a Minecraft machine remember things by moving objects rather than keeping Redstone powered?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0038",
+      "label": "critical path",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0039",
+      "label": "tick rate",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0040",
+      "label": "instruction latency",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0041",
+      "label": "carry propagation",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0042",
+      "label": "carry lookahead",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0043",
+      "label": "settling time",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0044",
+      "label": "framebuffer",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0045",
+      "label": "graphics processor",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0046",
+      "label": "world representation",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0047",
+      "label": "neural inference",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0048",
+      "label": "weight storage",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0049",
+      "label": "quantization format",
+      "aliases": [],
+      "category": "How could a Minecraft computer become genuinely useful rather than taking minutes to respond to a keypress?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0050",
+      "label": "netlist",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0051",
+      "label": "placement and routing",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0052",
+      "label": "standard cell",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0053",
+      "label": "wire crossing",
+      "aliases": [],
+      "category": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0054",
+      "label": "routing isolation",
+      "aliases": [],
+      "category": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0055",
+      "label": "design rule",
+      "aliases": [],
+      "category": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0056",
+      "label": "graph extraction",
+      "aliases": [],
+      "category": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "related_ids": [
+        "redstone-t-0060"
+      ]
+    },
+    {
+      "id": "redstone-t-0057",
+      "label": "circuit recognition",
+      "aliases": [],
+      "category": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0058",
+      "label": "intermediate representation",
+      "aliases": [],
+      "category": "Could I describe a machine in code and have a program build the entire Redstone structure for me?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0059",
+      "label": "event-driven simulation",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0060",
+      "label": "dependency graph",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0056"
+      ]
+    },
+    {
+      "id": "redstone-t-0061",
+      "label": "behavioral equivalence",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0062",
+      "label": "neighbor notification",
+      "aliases": [],
+      "category": "Can a Minecraft computer run far faster than Minecraft without changing what its circuitry computes?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0063",
+      "label": "event scheduling",
+      "aliases": [],
+      "category": "Can a Minecraft computer run far faster than Minecraft without changing what its circuitry computes?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0064",
+      "label": "redundant update",
+      "aliases": [],
+      "category": "Can a Minecraft computer run far faster than Minecraft without changing what its circuitry computes?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0065",
+      "label": "flying machine",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0069"
+      ]
+    },
+    {
+      "id": "redstone-t-0066",
+      "label": "slime block",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0067"
+      ]
+    },
+    {
+      "id": "redstone-t-0067",
+      "label": "honey block",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0066"
+      ]
+    },
+    {
+      "id": "redstone-t-0068",
+      "label": "locomotion",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0069",
+      "label": "push limit",
+      "aliases": [],
+      "category": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "related_ids": [
+        "redstone-t-0065"
+      ]
+    },
+    {
+      "id": "redstone-t-0070",
+      "label": "staged motion",
+      "aliases": [],
+      "category": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0071",
+      "label": "adhesion",
+      "aliases": [],
+      "category": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0072",
+      "label": "chunk loading",
+      "aliases": [],
+      "category": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0073",
+      "label": "simulation distance",
+      "aliases": [],
+      "category": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0074",
+      "label": "chunk boundary",
+      "aliases": [],
+      "category": "How can a piston-powered Minecraft machine travel indefinitely without leaving its power source behind?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0075",
+      "label": "item logistics",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0076",
+      "label": "automatic crafting",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0077",
+      "label": "inventory sensing",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0078",
+      "label": "stack compatibility",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": [
+        "redstone-t-0079"
+      ]
+    },
+    {
+      "id": "redstone-t-0079",
+      "label": "item filter",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": [
+        "redstone-t-0078",
+        "redstone-t-0081"
+      ]
+    },
+    {
+      "id": "redstone-t-0080",
+      "label": "threshold detector",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0081",
+      "label": "overflow protection",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": [
+        "redstone-t-0079"
+      ]
+    },
+    {
+      "id": "redstone-t-0082",
+      "label": "backpressure",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0083",
+      "label": "tileable sorter",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0084",
+      "label": "crafter",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0085",
+      "label": "recipe scheduling",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0086",
+      "label": "flow control",
+      "aliases": [],
+      "category": "Could I make a Minecraft factory that turns a request for an item into the production and delivery of that item?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0087",
+      "label": "causal discovery",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0090"
+      ]
+    },
+    {
+      "id": "redstone-t-0088",
+      "label": "quality diversity",
+      "aliases": [
+        "QD"
+      ],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": [
+        "redstone-t-0093"
+      ]
+    },
+    {
+      "id": "redstone-t-0089",
+      "label": "experimental synthesis",
+      "aliases": [],
+      "category": "What kinds of machines can we discover and build inside Minecraft using only the world's own rules?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0090",
+      "label": "intervention",
+      "aliases": [],
+      "category": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "related_ids": [
+        "redstone-t-0087"
+      ]
+    },
+    {
+      "id": "redstone-t-0091",
+      "label": "rival hypothesis",
+      "aliases": [],
+      "category": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0092",
+      "label": "held-out experiment",
+      "aliases": [],
+      "category": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0093",
+      "label": "evolutionary search",
+      "aliases": [],
+      "category": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "related_ids": [
+        "redstone-t-0088"
+      ]
+    },
+    {
+      "id": "redstone-t-0094",
+      "label": "behavior descriptor",
+      "aliases": [],
+      "category": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0095",
+      "label": "fitness function",
+      "aliases": [],
+      "category": "Could an AI learn enough of Minecraft's Redstone laws to invent machines that nobody has taught it to build?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0096",
+      "label": "trace comparison",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0097",
+      "label": "timing diagnosis",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0098",
+      "label": "write enable",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0099",
+      "label": "request-driven automation",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0100",
+      "label": "fault recovery",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0101",
+      "label": "inventory invariant",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0102",
+      "label": "state transition",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0103",
+      "label": "hardware synthesis",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0104",
+      "label": "differential test",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0105",
+      "label": "reversible motion",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0106",
+      "label": "station detector",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    },
+    {
+      "id": "redstone-t-0107",
+      "label": "cycle invariant",
+      "aliases": [],
+      "category": "What could I actually build in Minecraft to find out whether I understand these mechanisms?",
+      "related_ids": []
+    }
+  ],
+  "redirects": {}
+}
